@@ -9,3 +9,4 @@ Typing and clicking might sound fun but if we convert to jobs. It seem boring. S
 - [ ] programming mode
   - [ ] scripting 
   - [ ] learning
+  - [ ] shadowing
